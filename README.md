@@ -1,1 +1,1 @@
-# Atmosphere-restaurant is not a real Restaurant (lol).
+# This is not a real Restaurant (lol).
